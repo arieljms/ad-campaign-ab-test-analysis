@@ -65,7 +65,7 @@ Grafik Tahap 1 (ketimpangan grup dan konversi per exposure) juga ada di [`output
 
 ## Resume Bullet Point
 
-> Analyzed a 588K-user ad campaign A/B test (96:4 ad vs. PSA split) in Python (pandas, SciPy): confirmed a +0.77 pp conversion lift (+43.1%, p < 0.001) that held after day and exposure standardization, showed only 30.1% of ad-group purchases were incremental (full attribution overstated impact 3.3x), and traced virtually all incremental conversions to users who saw 31–200 ads, leading to a frequency-cap test design and a cost-per-incremental-conversion metric.
+> Menganalisis A/B test kampanye iklan pada 588.101 user (rasio iklan vs PSA 96:4) dengan Python (pandas, SciPy): membuktikan kenaikan konversi +0,77 pp (lift +43,1%, p-value 1,7 × 10⁻¹³) yang tetap stabil setelah komposisi hari dan exposure disetarakan, menunjukkan hanya 30,1% pembelian grup iklan yang benar-benar terjadi karena iklan (atribusi penuh melebih-lebihkan dampak 3,3 kali), dan menelusuri hampir seluruh konversi inkremental ke user yang melihat 31–200 iklan sebagai dasar desain uji frequency cap dan metrik biaya per konversi inkremental.
 
 ## Cara Menjalankan Ulang
 
